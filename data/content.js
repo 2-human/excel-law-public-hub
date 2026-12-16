@@ -66,7 +66,7 @@
         '<tr><td>There is no chat, no way to book a call and no confirmation page after the form.</td><td>People who reach out in the evening or on a weekend wait for an answer, and many call another firm.</td></tr>' +
         '<tr><td>The "Client Login" link goes nowhere.</td><td>The site promises clients an online account they cannot open.</td></tr>' +
         '<tr><td>The blog was last updated in April 2025.</td><td>People who search for help with a lawsuit from a specific creditor find other firms\' articles.</td></tr>' +
-        '<tr><td>Excel Law runs no Google or Facebook ads.</td><td>The parent firm already advertises on Google, with a separate phone number for each state so it can see which ads bring calls. Excel Law does not.</td></tr>' +
+        '<tr><td>Excel Law runs no Google or Facebook ads.</td><td>Its parent firm, The Law Firm of Higbee &amp; Associates, already advertises its RecordGone record-clearing service on Google, with a separate phone number for each state so it can see which ads bring calls. The same approach could work for debt relief, and the firm already knows how to run it.</td></tr>' +
         '<tr><td>Pages about text messages were added to the site on December 14.</td><td>Texting clients looks planned. It needs a record of each person\'s permission to be texted, and a system to send the texts from.</td></tr>' +
         '</tbody></table>' +
         '<div class="xl-prose"><p>None of this is unusual. It is what a firm looks like when the legal work has grown faster than the tools around it.</p></div>',
