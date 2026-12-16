@@ -160,8 +160,7 @@
       eyebrow: 'North Star Communications',
       title: 'We already do this work for a US consumer <em>debt-defense</em> law firm',
       lede: 'Throughout 2026 we have run marketing and lead handling for another national consumer debt-defense law firm.',
-      body: '<div class="xl-quote">A winning ad converting at roughly 33 percent, at a cost per acquisition of around 20 dollars, backed by a testing routine that made those numbers trustworthy.</div>' +
-        '<div class="xl-grid">' +
+      body: '<div class="xl-grid">' +
         '<div class="xl-card"><span class="xl-tag">Discovery</span><h3>Seven situations, seven directions</h3><p>We mapped the market into distinct situations (sued, harassment, garnishment, medical, payday, credit card and more), each with its own language and urgency, and tested which ones produced clients.</p></div>' +
         '<div class="xl-card"><span class="xl-tag">Landing pages</span><h3>A cluster of pages by situation</h3><p>More than 28 landing-page variants built from shared components, each with alternative heroes, a claims bar and one FAQ, plus a microsite of service pages with its own menu.</p></div>' +
         '<div class="xl-card"><span class="xl-tag">Ads</span><h3>Google, Meta and Nextdoor</h3><p>More than 36 ad-copy variations, weekly search-term reviews, a phone number per ad group, Meta instant forms, and a retargeting ladder with its own creative.</p></div>' +
