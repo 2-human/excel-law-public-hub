@@ -21,6 +21,7 @@
       { label: 'Introduction', route: '/showcase' },
       { label: 'Client: sued over a card', route: '/journey/sued' },
       { label: 'Client: collectors calling', route: '/journey/collectors' },
+      { label: 'Client: inside the portal', route: '/journey/portal' },
       { label: 'Intake team', route: '/journey/intake' },
       { label: 'Attorney', route: '/journey/attorney' },
       { label: 'Negotiator', route: '/journey/negotiator' },
@@ -191,11 +192,12 @@
       title: 'A detailed walk through a <em>real</em> HubSpot buildout',
       lede: 'This is not a mockup. We built a complete HubSpot Enterprise account for Excel Law Firm, based on your website and on what we know about debt-defense work and how a firm like yours runs.',
       body: '<div class="xl-prose"><p>The account has your website on HubSpot (with your content and your attorneys as blog authors), the forms and chat that capture leads, records for debts, lawsuits and settlements, the automation between them, a help desk, and five dashboards. To make it feel lived in, we filled it with about 150 invented people at every stage, from a first visit to a settled account, and ran real visits and chats through the live site.</p>' +
-        '<p>Each journey below follows one person through the setup, step by step: a short explanation of what happens and a screenshot of where it happens. Two journeys are from the client\'s side. The rest are from the side of the people at the firm who serve them.</p>' +
+        '<p>Each journey below follows one person through the setup, step by step: a short explanation of what happens and a screenshot of where it happens. Three journeys are from the client\'s side. The rest are from the side of the people at the firm who serve them.</p>' +
         '<p><b>About the data.</b> Every client, phone number and email in the screenshots is invented (example.com addresses, 555 numbers). Your attorneys appear by their public names as owners of cases and authors of articles. No email or text message went to a real person.</p></div>' +
         '<div class="xl-prose"><h2>Clients</h2></div><div class="xl-grid">' +
         '<a class="xl-card" href="#/journey/sued"><span class="xl-tag">Client</span><h3>Sued over a credit card</h3><p>From a Google search on the day the papers arrive to an answered lawsuit and settled accounts.</p></a>' +
-        '<a class="xl-card" href="#/journey/collectors"><span class="xl-tag">Client</span><h3>Collectors calling</h3><p>From an article read late at night to a conversation with intake the next morning.</p></a></div>' +
+        '<a class="xl-card" href="#/journey/collectors"><span class="xl-tag">Client</span><h3>Collectors calling</h3><p>From an article read late at night to a conversation with intake the next morning.</p></a>' +
+        '<a class="xl-card" href="#/journey/portal"><span class="xl-tag">Client</span><h3>Inside the client portal</h3><p>Seven months into her program: what a client sees when she signs in.</p></a></div>' +
         '<div class="xl-prose"><h2>The firm</h2></div><div class="xl-grid">' +
         '<a class="xl-card" href="#/journey/intake"><span class="xl-tag">Team</span><h3>Intake team</h3><p>New leads, calls, qualification and consultations.</p></a>' +
         '<a class="xl-card" href="#/journey/attorney"><span class="xl-tag">Team</span><h3>Attorney</h3><p>Lawsuits, answer deadlines and escalations.</p></a>' +
@@ -224,7 +226,7 @@
         { title: 'Each of his debts is tracked on its own', text: 'Creditor, current owner, balance and status for every account, linked to him and to his enrolment. Negotiators work from these records, not from spreadsheets.', where: 'HubSpot › Debts (custom object)', shot: 'a09_debt' },
         { title: 'The lawsuit has a deadline nobody can miss', text: 'When the served date is entered, HubSpot works out the answer deadline, assigns his attorney and schedules reminders and an escalation before it falls due. His case ended dismissed.', where: 'HubSpot › Lawsuits (custom object)', shot: 'a10_lawsuit' },
         { title: 'Settlements come to him for approval', text: 'Each offer is a settlement record. When it is sent to him he gets an approval email; once he approves, the negotiator is tasked to confirm the agreement and set up payments, and the debt is marked settled.', where: 'HubSpot › Settlements (custom object)', shot: 'a11_settlement' },
-        { title: 'He can see his own case online', text: 'The client portal replaces the "Client Login" link that goes nowhere today. Clients sign in to see their own debts and settlements, straight from the same records.', where: 'HubSpot memberships page /client-portal', shot: 'w10_portal' },
+        { title: 'He can see his own case online', text: 'The client portal replaces the "Client Login" link that goes nowhere today. Clients sign in to see their own debts and settlements, straight from the same records.', where: 'HubSpot memberships page /client-portal', shot: 'p01_overview' },
         { title: 'When he has a question, it becomes a ticket', text: 'A question about a payment date goes to client service as a ticket with his records attached, so whoever answers sees the whole case.', where: 'HubSpot › Help desk', shot: 'a12_ticket' }
       ],
       next: [['/journey/collectors', 'Next journey: collectors calling']]
@@ -241,6 +243,23 @@
         { title: 'A chat offers to help, without a phone call', text: 'After she scrolls a little, a chat opens. It asks her situation, total debt, state, name, phone and email, one question at a time. It never opens on the thank-you page or after she has used the form.', where: 'HubSpot chatflow "Intake bot"', shot: 'b02_chat' },
         { title: 'The whole conversation is kept on her record', text: 'Every message, from the bot\'s first question to her answers, is saved on her contact record. When a person takes over, the chat is assigned round robin to whoever on the intake team is available; after hours she is told when the office opens and gets the number to call.', where: 'Contact record › Activities › Live chat', shot: 'b03_inbox' },
         { title: 'Her answers are already on her record', text: 'The bot writes every answer to her contact record, marks the lead channel as chat and runs the same qualification as the form. Intake calls her in the morning knowing her situation.', where: 'HubSpot › Contacts › Renata Cho', shot: 'b04_contact' }
+      ],
+      next: [['/journey/portal', 'Next: inside her client portal']]
+    },
+
+    '/journey/portal': {
+      eyebrow: 'Showcase · Client journey',
+      title: 'Inside the client portal',
+      lede: 'Seven months after that first chat, the same client signs in to see where her program stands. Everything on the page is read live from her HubSpot records.',
+      persona: { initials: 'RC', name: 'Renata Cho, Georgia (invented)', about: 'Five credit cards, $31,400 in all. Deposits $468 a month into a program account in her name, month 7 of 36.', goal: 'Wants to know what has been settled, what is next, and whether anything needs her.' },
+      steps: [
+        { title: 'The first thing she sees is what needs her', text: 'A settlement offer from Discover is waiting for her signature, with the amount, the payment plan and the date it expires. Below it: total enrolled debt, the balance in her program account, what she has saved on settled accounts so far, and her next deposit. Each figure is worked out from her own records when the page loads.', where: 'HubSpot members-only page /client-portal, signed in as the client', shot: 'p01_overview' },
+        { title: 'Every card, who holds it now, and where it stands', text: 'Capital One is settled and being paid off. Discover has an offer waiting. Chase is in negotiation, and Citi has been sold to a collection agency, which the portal names so a call from them is no surprise. Settlements show the percentage, the plan and whether she has approved them.', where: 'Debts and Settlements (custom objects)', shot: 'p02_debts' },
+        { title: 'Every deposit and every payment to a creditor', text: 'Her monthly deposits and the Capital One instalments in one list, newest first. The August deposit that bounced and cleared on retry is there too, so the record matches her bank statement.', where: 'Program payments (custom object)', shot: 'p03_payments' },
+        { title: 'Her documents, grouped the way she thinks of them', text: 'Signed agreements, settlement letters, the letters the firm sent each creditor and monthly statements, each with a status. Eighteen in all, each stored once in HubSpot and linked to the card it concerns.', where: 'Client documents (custom object) with files in HubSpot', shot: 'p04_documents' },
+        { title: 'Nothing is agreed until she signs', text: 'The offer letter sets out the balance, the 45% settlement, six payments and what she saves, and says plainly that she can decline. "Review and sign the offer" on the portal opens this letter.', where: 'Sample PDF generated for the demo', shot: 'p05_offer_pdf' },
+        { title: 'Her questions become requests she can follow', text: 'When a collector kept calling her at work, client service opened a ticket and asked the collector to stop. She sees it as "We are on it" until it is resolved, with the number to call if it happens again.', where: 'Tickets in the client service help desk', shot: 'p06_requests' },
+        { title: 'Behind the portal: every message on one record', text: 'Monthly statements, payment confirmations, the offer email and her text replies are all logged on her contact record, next to her program deal and open tasks for the negotiator. Whoever she talks to sees the same history she does.', where: 'HubSpot › Contacts › Renata Cho › Emails', shot: 'p07_emails' }
       ],
       next: [['/journey/intake', 'Next: the intake team']]
     },
@@ -301,7 +320,7 @@
       steps: [
         { title: 'Every client question in one help desk', text: 'Questions from email, chat and forms become tickets, sorted by status and priority.', where: 'HubSpot › Help desk', shot: 'c01_helpdesk' },
         { title: 'A ticket with the case attached', text: 'The ticket shows the client, their enrolment, debts and lawsuits, so the answer is right the first time.', where: 'Ticket record', shot: 'c02_ticket' },
-        { title: 'Clients can look things up themselves', text: 'The client portal shows each client their own debts and settlements, which answers many questions before they are asked.', where: 'HubSpot memberships page /client-portal', shot: 'w10_portal' },
+        { title: 'Clients can look things up themselves', text: 'The client portal shows each client their own debts and settlements, which answers many questions before they are asked.', where: 'HubSpot memberships page /client-portal', shot: 'p01_overview' },
         { title: 'The service dashboard', text: 'Tickets by stage and priority, so the team lead can see what is waiting.', where: 'Dashboard "Service"', shot: 'c03_dash' }
       ],
       next: [['/journey/management', 'Next: managing partner and marketing']]
