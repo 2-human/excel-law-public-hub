@@ -358,7 +358,7 @@
       lede: 'A program runs for years. Clients who feel looked after stay in it, refer friends and leave good reviews.',
       persona: { initials: 'CS', name: 'Client service specialist', about: 'Answers enrolled clients\' questions about payments, settlements and court dates.', goal: 'Answer every client quickly, with the whole case in view.' },
       steps: [
-        { title: 'Every client question in one help desk', text: 'Questions from email, chat and forms become tickets, sorted by status and priority.', where: 'HubSpot › Help desk', shot: 'c01_helpdesk' },
+        { title: 'Every client question in one help desk', text: 'Questions from email, chat, calls and forms become tickets, sorted by status and priority. The Channel column shows how each one arrived. In this demo the channels are illustrative; they fill in on their own once the firm\'s email, chat and phone lines are connected to the help desk.', where: 'HubSpot › Help desk', shot: 'c01_helpdesk' },
         { title: 'A ticket with the case attached', text: 'The ticket shows the client, their enrolment, debts and lawsuits, so the answer is right the first time.', where: 'Ticket record', shot: 'c02_ticket' },
         { title: 'Clients can look things up themselves', text: 'The client portal shows each client their own debts and settlements, which answers many questions before they are asked.', where: 'HubSpot memberships page /client-portal', shot: 'p01_overview' },
         { title: 'The service dashboard', text: 'Tickets by stage and priority, so the team lead can see what is waiting.', where: 'Dashboard "Service"', shot: 'c03_dash' }
