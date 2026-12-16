@@ -1,0 +1,41 @@
+/* North Star look for the Excel Law proposal: cream paper, ink, DM Serif headlines. */
+.brand svg{width:22px;height:22px;margin-right:8px;fill:currentColor;vertical-align:-4px}
+.brand svg path{fill:currentColor}
+.app-main h1{font-family:var(--hub-font-head);font-weight:400;font-size:34px;line-height:1.15;letter-spacing:-.01em;max-width:780px}
+.app-main h1 em{font-style:italic}
+.app-main .lead{font-size:17px;max-width:720px;color:var(--hub-mute)}
+.xl-page{max-width:980px;padding-bottom:60px}
+.xl-eyebrow{font:500 11px/1 var(--hub-font);letter-spacing:.14em;text-transform:uppercase;color:var(--hub-mute);margin:0 0 12px}
+.xl-prose{max-width:720px;font-size:15px;line-height:1.65}
+.xl-prose h2{font-family:var(--hub-font-head);font-weight:400;font-size:24px;margin:36px 0 10px}
+.xl-prose ul{padding-left:20px}.xl-prose li{margin:4px 0}
+.xl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:18px 0}
+.xl-card{background:var(--hub-card);border:1px solid var(--hub-line);border-radius:10px;padding:16px 18px}
+.xl-card h3{font-size:15px;margin:0 0 6px}.xl-card p{margin:0;color:var(--hub-mute);font-size:13.5px;line-height:1.55}
+.xl-card .xl-tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--hub-mute);margin-bottom:6px}
+.xl-table{width:100%;border-collapse:collapse;font-size:14px;margin:14px 0;background:var(--hub-card);border:1px solid var(--hub-line);border-radius:10px;overflow:hidden}
+.xl-table th,.xl-table td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--hub-line);vertical-align:top}
+.xl-table th{font-weight:500;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--hub-mute);background:var(--hub-soft)}
+.xl-table tr:last-child td{border-bottom:0}
+.xl-quote{border-left:3px solid var(--hub-ink);padding:4px 0 4px 16px;margin:20px 0;font-family:var(--hub-font-head);font-size:20px;line-height:1.4;max-width:720px}
+.xl-persona{display:flex;gap:16px;align-items:flex-start;background:var(--hub-card);border:1px solid var(--hub-line);border-radius:12px;padding:16px 18px;margin:18px 0 8px;max-width:860px}
+.xl-persona__av{flex:0 0 46px;height:46px;border-radius:50%;background:var(--hub-ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:500}
+.xl-persona p{margin:2px 0;color:var(--hub-mute);font-size:13.5px}.xl-persona b{color:var(--hub-ink)}
+.xl-steps{counter-reset:s;margin-top:24px}
+.xl-step{display:grid;grid-template-columns:44px 1fr;gap:6px 16px;padding:22px 0;border-top:1px solid var(--hub-line)}
+.xl-step__n{width:34px;height:34px;border-radius:50%;border:1px solid var(--hub-ink);display:flex;align-items:center;justify-content:center;font-weight:500}
+.xl-step h2{font-family:var(--hub-font-head);font-weight:400;font-size:21px;margin:2px 0 6px}
+.xl-step p{margin:0 0 8px;max-width:720px;line-height:1.6}
+.xl-where{font-size:12px;color:var(--hub-mute);letter-spacing:.02em}
+.xl-where b{font-weight:500;color:var(--hub-ink)}
+.xl-shot{grid-column:2;display:block;margin-top:8px;border:1px solid var(--hub-line);border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.06);max-width:880px}
+.xl-shot img{display:block;width:100%;height:auto}
+.xl-shot--phone{max-width:300px}
+.xl-ad{grid-column:2;max-width:620px;background:#fff;border:1px solid var(--hub-line);border-radius:10px;padding:16px 18px;font-family:Arial,sans-serif;margin-top:8px}
+.xl-ad__sp{font-size:12px;color:#202124}.xl-ad__url{font-size:12px;color:#4d5156;margin:2px 0 4px}
+.xl-ad__h{color:#1a0dab;font-size:19px;line-height:1.3;margin:0 0 4px}.xl-ad__d{font-size:14px;color:#4d5156;line-height:1.5}
+.xl-badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;border:1px solid var(--hub-line);margin-left:6px;color:var(--hub-mute);vertical-align:2px}
+.xl-next{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 0}
+.xl-next a{border:1px solid var(--hub-ink);border-radius:30px;padding:8px 16px;text-decoration:none;color:var(--hub-ink);font-weight:500}
+.xl-next a.xl-primary{background:var(--hub-ink);color:#fff}
+@media (max-width:700px){.app-main h1{font-size:27px}.xl-step{grid-template-columns:1fr}.xl-step__n{display:none}.xl-shot,.xl-ad{grid-column:1}}
