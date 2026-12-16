@@ -191,7 +191,7 @@
     '/portal-screens': {
       eyebrow: 'Showcase · Client portal',
       title: 'The client portal, screen by screen',
-      lede: 'What a client sees from the moment they sign in, on a computer and on a phone.',
+      lede: 'What a client sees from the moment they sign in, on a computer and on a phone, including signing an offer and opening a request.',
       body: '<div class="xl-prose"><p>These are the screens of the client portal exactly as they render in HubSpot: the sign-in pages from the live test site, and the signed-in pages rendered by HubSpot for our invented client, Renata Cho, from her own records. Scroll inside each window.</p></div>' +
         '<div class="xl-prose"><h2>1. Signing in</h2><p>The link in the client\'s invitation email, or the Client portal link on the website, opens this page. It carries the firm\'s look, gives the client service number for anyone stuck, and offers a one-time sign-in link by email instead of a password.</p></div>' +
         '<div class="xl-pair">' +
@@ -217,10 +217,29 @@
         '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q04_phone_5.jpg" alt="Documents"></div><figcaption>Documents</figcaption></figure>' +
         '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q04_phone_6.jpg" alt="Requests and help"></div><figcaption>Requests and help</figcaption></figure>' +
         '</div>' +
+        '<div class="xl-prose"><h2>5. Signing an offer</h2><p>"Review and sign the offer" opens the terms right in the portal: who it is with, what she pays, the plan and the deadline, with the full letter one tap away. She ticks that she approves it and types her name, which works as her signature. The name has to match her account.</p></div>' +
+        '<figure class="xl-browser"><div class="xl-browser__bar"><i></i><i></i><i></i><span>Client portal · Excel Law Firm</span></div>' +
+        '<div class="xl-browser__view"><img loading="lazy" src="assets/shots/r01_sign.jpg" alt="Signing the Discover offer in the portal"></div></figure>' +
+        '<div class="xl-prose"><p>The moment she signs, the offer card turns green and the Discover account reads "Signed, being confirmed". Her negotiator gets a high-priority task, due the next business day, to confirm the offer with the creditor. Only then does the settlement become Approved, so the portal never shows a deal as final before it is.</p></div>' +
+        '<div class="xl-pair">' +
+        '<figure class="xl-browser"><div class="xl-browser__bar"><i></i><i></i><i></i><span>Client portal · Excel Law Firm</span></div>' +
+        '<div class="xl-browser__view"><img loading="lazy" src="assets/shots/r04_signed.jpg" alt="After signing: the offer card and the Discover account"></div></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/r06_signed_phone.jpg" alt="After signing, on a phone"></div><figcaption>After signing, on a phone</figcaption></figure>' +
+        '</div>' +
+        '<div class="xl-prose"><h2>6. Opening a request</h2><p>A collector calls again, a phone number changes, a document is missing: she picks the topic, writes what happened and sends it. HubSpot opens a help desk ticket for her client service team, named by the topic and assigned to her owner. The portal lists it straight away with "We received your request" until the team writes her an update.</p></div>' +
+        '<div class="xl-pair">' +
+        '<figure class="xl-browser"><div class="xl-browser__bar"><i></i><i></i><i></i><span>Client portal · Excel Law Firm</span></div>' +
+        '<div class="xl-browser__view"><img loading="lazy" src="assets/shots/r02_request.jpg" alt="Opening a new request"></div></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/r07_request_phone.jpg" alt="The request form on a phone"></div><figcaption>The request form on a phone</figcaption></figure>' +
+        '</div>' +
+        '<figure class="xl-browser"><div class="xl-browser__bar"><i></i><i></i><i></i><span>Client portal · Excel Law Firm</span></div>' +
+        '<div class="xl-browser__view"><img loading="lazy" src="assets/shots/r03_request_sent.jpg" alt="The confirmation after sending"></div></figure>' +
+        '<figure class="xl-browser"><div class="xl-browser__bar"><i></i><i></i><i></i><span>Client portal · Excel Law Firm</span></div>' +
+        '<div class="xl-browser__view"><img loading="lazy" src="assets/shots/r05_requests_after.jpg" alt="The new request in her list"></div></figure>' +
         '<div class="xl-prose"><h2>What works today, and what comes next</h2><ul>' +
-        '<li><b>Built and live in the test account:</b> the members-only page, the four sign-in pages above, the client\'s records behind every figure, and the access group that decides who may sign in.</li>' +
+        '<li><b>Built and tested in the test account:</b> the members-only page, the four sign-in pages, signing an offer and opening a request. Both were sent as Renata: her signature landed on her record, her negotiator got the task, and her request became a help desk ticket. Two workflows do this, and neither sends an email.</li>' +
         '<li><b>Needs one setting before clients can sign in:</b> HubSpot sends the invitation email only from a connected email domain, so the firm\'s domain has to be connected first. Until then the signed-in pages are shown through HubSpot\'s own preview of the client.</li>' +
-        '<li><b>Next to build:</b> signing the offer inside the portal instead of opening the letter, and a short form that opens a request for the client service team.</li></ul></div>',
+        '<li><b>A choice for the firm:</b> the typed-name signature is a simple approval that the negotiator confirms. If the firm wants a signing service with an audit certificate for settlement letters, it can replace this one step without changing the rest of the portal.</li></ul></div>',
       next: [['/journey/portal', 'Read the story behind these screens'], ['/showcase', 'All journeys']]
     },
 
@@ -235,7 +254,7 @@
         '<a class="xl-card" href="#/journey/sued"><span class="xl-tag">Client</span><h3>Sued over a credit card</h3><p>From a Google search on the day the papers arrive to an answered lawsuit and settled accounts.</p></a>' +
         '<a class="xl-card" href="#/journey/collectors"><span class="xl-tag">Client</span><h3>Collectors calling</h3><p>From an article read late at night to a conversation with intake the next morning.</p></a>' +
         '<a class="xl-card" href="#/journey/portal"><span class="xl-tag">Client</span><h3>Inside the client portal</h3><p>Seven months into her program: what a client sees when she signs in.</p></a>' +
-        '<a class="xl-card" href="#/portal-screens"><span class="xl-tag">Client</span><h3>Client portal screens</h3><p>Every screen of the portal, from sign-in to signed in, on a computer and on a phone.</p></a></div>' +
+        '<a class="xl-card" href="#/portal-screens"><span class="xl-tag">Client</span><h3>Client portal screens</h3><p>Every screen of the portal on a computer and a phone, from sign-in to signing an offer and opening a request.</p></a></div>' +
         '<div class="xl-prose"><h2>The firm</h2></div><div class="xl-grid">' +
         '<a class="xl-card" href="#/journey/intake"><span class="xl-tag">Team</span><h3>Intake team</h3><p>New leads, calls, qualification and consultations.</p></a>' +
         '<a class="xl-card" href="#/journey/attorney"><span class="xl-tag">Team</span><h3>Attorney</h3><p>Lawsuits, answer deadlines and escalations.</p></a>' +
