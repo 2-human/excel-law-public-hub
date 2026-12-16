@@ -22,6 +22,7 @@
       { label: 'Client: sued over a card', route: '/journey/sued' },
       { label: 'Client: collectors calling', route: '/journey/collectors' },
       { label: 'Client: inside the portal', route: '/journey/portal' },
+      { label: 'Client portal screens', route: '/portal-screens' },
       { label: 'Intake team', route: '/journey/intake' },
       { label: 'Attorney', route: '/journey/attorney' },
       { label: 'Negotiator', route: '/journey/negotiator' },
@@ -187,6 +188,42 @@
       next: [['/showcase', 'Go to the showcase']]
     },
 
+    '/portal-screens': {
+      eyebrow: 'Showcase · Client portal',
+      title: 'The client portal, screen by screen',
+      lede: 'What a client sees from the moment they sign in, on a computer and on a phone.',
+      body: '<div class="xl-prose"><p>These are the screens of the client portal exactly as they render in HubSpot: the sign-in pages from the live test site, and the signed-in pages rendered by HubSpot for our invented client, Renata Cho, from her own records. Scroll inside each window.</p></div>' +
+        '<div class="xl-prose"><h2>1. Signing in</h2><p>The link in the client\'s invitation email, or the Client portal link on the website, opens this page. It carries the firm\'s look, gives the client service number for anyone stuck, and offers a one-time sign-in link by email instead of a password.</p></div>' +
+        '<div class="xl-pair">' +
+        '<figure class="xl-browser"><div class="xl-browser__bar"><i></i><i></i><i></i><span>Client portal · Excel Law Firm</span></div>' +
+        '<div class="xl-browser__view" style="max-height:560px"><img loading="lazy" src="assets/shots/q01_signin.jpg" alt="Sign-in page on a computer"></div></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q01_signin_phone.jpg" alt="On a phone"></div><figcaption>On a phone</figcaption></figure>' +
+        '</div>' +
+        '<div class="xl-prose"><h2>2. Forgotten password</h2><p>One field and one button. HubSpot emails a link to choose a new password; the page that opens from it uses the same look.</p></div>' +
+        '<div class="xl-pair">' +
+        '<figure class="xl-browser"><div class="xl-browser__bar"><i></i><i></i><i></i><span>Client portal · Excel Law Firm</span></div>' +
+        '<div class="xl-browser__view" style="max-height:560px"><img loading="lazy" src="assets/shots/q02_reset.jpg" alt="Reset password page on a computer"></div></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q02_reset_phone.jpg" alt="On a phone"></div><figcaption>On a phone</figcaption></figure>' +
+        '</div>' +
+        '<div class="xl-prose"><h2>3. Signed in, on a computer</h2><p>The whole page as Renata sees it, top to bottom: the offer waiting for her signature, her program at a glance, her five cards, both settlements, every deposit and creditor payment, eighteen documents, her two requests and how to reach the team. Each figure is read live from her HubSpot records when the page loads.</p></div>' +
+        '<figure class="xl-browser"><div class="xl-browser__bar"><i></i><i></i><i></i><span>Client portal · Excel Law Firm</span></div>' +
+        '<div class="xl-browser__view" style="max-height:720px"><img loading="lazy" src="assets/shots/q03_portal_full.jpg" alt="Client portal signed in, full page"></div></figure>' +
+        '<div class="xl-prose"><h2>4. Signed in, on a phone</h2><p>Most clients will check the portal on a phone. Tables turn into cards, the section buttons wrap, and the phone numbers call with one tap.</p></div>' +
+        '<div class="xl-phones">' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q04_phone_1.jpg" alt="Top: the offer waiting"></div><figcaption>Top: the offer waiting</figcaption></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q04_phone_2.jpg" alt="Program at a glance"></div><figcaption>Program at a glance</figcaption></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q04_phone_3.jpg" alt="Her five cards"></div><figcaption>Her five cards</figcaption></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q04_phone_4.jpg" alt="Settlements and payments"></div><figcaption>Settlements and payments</figcaption></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q04_phone_5.jpg" alt="Documents"></div><figcaption>Documents</figcaption></figure>' +
+        '<figure class="xl-phone"><div class="xl-phone__view"><img loading="lazy" src="assets/shots/q04_phone_6.jpg" alt="Requests and help"></div><figcaption>Requests and help</figcaption></figure>' +
+        '</div>' +
+        '<div class="xl-prose"><h2>What works today, and what comes next</h2><ul>' +
+        '<li><b>Built and live in the test account:</b> the members-only page, the four sign-in pages above, the client\'s records behind every figure, and the access group that decides who may sign in.</li>' +
+        '<li><b>Needs one setting before clients can sign in:</b> HubSpot sends the invitation email only from a connected email domain, so the firm\'s domain has to be connected first. Until then the signed-in pages are shown through HubSpot\'s own preview of the client.</li>' +
+        '<li><b>Next to build:</b> signing the offer inside the portal instead of opening the letter, and a short form that opens a request for the client service team.</li></ul></div>',
+      next: [['/journey/portal', 'Read the story behind these screens'], ['/showcase', 'All journeys']]
+    },
+
     '/showcase': {
       eyebrow: 'Showcase',
       title: 'A detailed walk through a <em>real</em> HubSpot buildout',
@@ -197,7 +234,8 @@
         '<div class="xl-prose"><h2>Clients</h2></div><div class="xl-grid">' +
         '<a class="xl-card" href="#/journey/sued"><span class="xl-tag">Client</span><h3>Sued over a credit card</h3><p>From a Google search on the day the papers arrive to an answered lawsuit and settled accounts.</p></a>' +
         '<a class="xl-card" href="#/journey/collectors"><span class="xl-tag">Client</span><h3>Collectors calling</h3><p>From an article read late at night to a conversation with intake the next morning.</p></a>' +
-        '<a class="xl-card" href="#/journey/portal"><span class="xl-tag">Client</span><h3>Inside the client portal</h3><p>Seven months into her program: what a client sees when she signs in.</p></a></div>' +
+        '<a class="xl-card" href="#/journey/portal"><span class="xl-tag">Client</span><h3>Inside the client portal</h3><p>Seven months into her program: what a client sees when she signs in.</p></a>' +
+        '<a class="xl-card" href="#/portal-screens"><span class="xl-tag">Client</span><h3>Client portal screens</h3><p>Every screen of the portal, from sign-in to signed in, on a computer and on a phone.</p></a></div>' +
         '<div class="xl-prose"><h2>The firm</h2></div><div class="xl-grid">' +
         '<a class="xl-card" href="#/journey/intake"><span class="xl-tag">Team</span><h3>Intake team</h3><p>New leads, calls, qualification and consultations.</p></a>' +
         '<a class="xl-card" href="#/journey/attorney"><span class="xl-tag">Team</span><h3>Attorney</h3><p>Lawsuits, answer deadlines and escalations.</p></a>' +
@@ -258,10 +296,10 @@
         { title: 'Every deposit and every payment to a creditor', text: 'Her monthly deposits and the Capital One instalments in one list, newest first. The August deposit that bounced and cleared on retry is there too, so the record matches her bank statement.', where: 'Program payments (custom object)', shot: 'p03_payments' },
         { title: 'Her documents, grouped the way she thinks of them', text: 'Signed agreements, settlement letters, the letters the firm sent each creditor and monthly statements, each with a status. Eighteen in all, each stored once in HubSpot and linked to the card it concerns.', where: 'Client documents (custom object) with files in HubSpot', shot: 'p04_documents' },
         { title: 'Nothing is agreed until she signs', text: 'The offer letter sets out the balance, the 45% settlement, six payments and what she saves, and says plainly that she can decline. "Review and sign the offer" on the portal opens this letter.', where: 'Sample PDF generated for the demo', shot: 'p05_offer_pdf' },
-        { title: 'Her questions become requests she can follow', text: 'When a collector kept calling her at work, client service opened a ticket and asked the collector to stop. She sees it as "We are on it" until it is resolved, with the number to call if it happens again.', where: 'Tickets in the client service help desk', shot: 'p06_requests' },
+        { title: 'Her questions become requests she can follow', text: 'When a collector kept calling her at work, client service opened a ticket and asked the collector in writing to contact the firm instead. She sees a short update written for her, marked "We are on it" until it is resolved, with the number to call if it happens again.', where: 'Tickets in the client service help desk', shot: 'p06_requests' },
         { title: 'Behind the portal: every message on one record', text: 'Monthly statements, payment confirmations, the offer email and her text replies are all logged on her contact record, next to her program deal and open tasks for the negotiator. Whoever she talks to sees the same history she does.', where: 'HubSpot › Contacts › Renata Cho › Emails', shot: 'p07_emails' }
       ],
-      next: [['/journey/intake', 'Next: the intake team']]
+      next: [['/portal-screens', 'See every portal screen'], ['/journey/intake', 'Next: the intake team']]
     },
 
     '/journey/intake': {
