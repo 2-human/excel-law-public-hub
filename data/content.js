@@ -159,7 +159,7 @@
     '/track-record': {
       eyebrow: 'North Star Communications',
       title: 'We already do this work for a US consumer <em>debt-defense</em> law firm',
-      lede: 'Throughout 2026 we have run marketing and lead handling for another national consumer debt-defense law firm. We do not name clients without their permission, so here is the work, not the name.',
+      lede: 'Throughout 2026 we have run marketing and lead handling for another national consumer debt-defense law firm.',
       body: '<div class="xl-quote">A winning ad converting at roughly 33 percent, at a cost per acquisition of around 20 dollars, backed by a testing routine that made those numbers trustworthy.</div>' +
         '<div class="xl-grid">' +
         '<div class="xl-card"><span class="xl-tag">Discovery</span><h3>Seven situations, seven directions</h3><p>We mapped the market into distinct situations (sued, harassment, garnishment, medical, payday, credit card and more), each with its own language and urgency, and tested which ones produced clients.</p></div>' +
