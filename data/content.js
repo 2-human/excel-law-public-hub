@@ -51,25 +51,25 @@
     '/situation': {
       eyebrow: 'Proposal · 01',
       title: 'Where you are today',
-      lede: 'What we found on excel.law and in the public ad libraries on 15 December 2026. It is an outside view, so treat it as a starting point for a conversation.',
+      lede: 'We looked at excel.law and at the public records of online ads on December 15, 2026. This is what anyone on the outside can see, so it is a starting point for a conversation, not a verdict.',
       body: '<div class="xl-prose"><h2>What is strong</h2><ul>' +
-        '<li>You are a law firm, not a settlement company. If a creditor sues over an enrolled debt, the same firm defends it at no added attorneys\' fees (trial court). Most debt-relief marketers cannot say that.</li>' +
-        '<li>Thirty attorneys and a network that covers all 50 states, with every client paired with an attorney licensed in their state.</li>' +
-        '<li>Since 2006, more than 1,000 cases litigated against creditors, and an A+ BBB rating.</li>' +
-        '<li>A clear qualification line: the quote form starts at $7,500 of unsecured debt.</li></ul>' +
-        '<h2>What is holding it back</h2></div>' +
-        '<table class="xl-table"><thead><tr><th>Today</th><th>What it costs you</th></tr></thead><tbody>' +
-        '<tr><td>No analytics, ad tag or call tracking on any page</td><td>No way to know which source produces clients, so no way to spend with confidence</td></tr>' +
-        '<tr><td>One phone number everywhere</td><td>Calls, often the most valuable leads, cannot be traced to a campaign</td></tr>' +
-        '<tr><td>A single-step form with no situation or UTM fields</td><td>Intake starts every call blind: sued, garnished or just behind on cards?</td></tr>' +
-        '<tr><td>No landing pages by situation; the lawsuit defense benefit sits in paragraph three of the program page</td><td>A person who was just served sees a general debt-relief page</td></tr>' +
-        '<tr><td>No chat, no booking, no thank-you page</td><td>People who reach out after hours wait, and many call someone else</td></tr>' +
-        '<tr><td>"Client Login" links to nothing</td><td>The site promises an online portal that clients cannot open</td></tr>' +
-        '<tr><td>Blog last updated April 2025</td><td>Search traffic for "sued by [creditor]" goes to competitors</td></tr>' +
-        '<tr><td>No Google or Meta ads for excel.law</td><td>The parent firm already buys search traffic with tracked numbers per state; Excel Law does not</td></tr>' +
-        '<tr><td>SMS pages republished on 14 December</td><td>SMS is clearly coming; it needs consent capture and a CRM to send from</td></tr>' +
+        '<li>You are a law firm, not a debt settlement company. If a creditor sues a client over a debt in the program, your attorneys defend the case at no extra attorneys\' fees in the trial court. Most companies that advertise debt relief cannot offer that.</li>' +
+        '<li>Thirty attorneys, and every client works with an attorney licensed in their own state, in all 50 states.</li>' +
+        '<li>More than 1,000 cases taken to court against creditors since 2006, and an A+ rating with the Better Business Bureau.</li>' +
+        '<li>A clear starting point: the quote form is for people with $7,500 or more of credit card and other unsecured debt.</li></ul>' +
+        '<h2>What is holding it back</h2><p>None of these is a legal problem. They are about how people find the firm, how they reach it, and what the firm can learn from each new client.</p></div>' +
+        '<table class="xl-table"><thead><tr><th>What we saw</th><th>Why it matters</th></tr></thead><tbody>' +
+        '<tr><td>The website does not record where visitors come from.</td><td>You cannot tell whether a new client found you through Google, a referral or an ad, so it is hard to know where your money is best spent.</td></tr>' +
+        '<tr><td>The same phone number appears everywhere.</td><td>When someone calls, nobody can tell which ad or page made them pick up the phone. Calls are often your best leads.</td></tr>' +
+        '<tr><td>The contact form asks only for a name and contact details.</td><td>Your intake team starts every call without knowing the person\'s situation: sued, wages garnished or just behind on cards.</td></tr>' +
+        '<tr><td>There is no page for each situation. That your attorneys defend lawsuits is mentioned in the third paragraph of the program page.</td><td>Someone who was just served with a lawsuit lands on a general debt relief page and may not see that you help with exactly that.</td></tr>' +
+        '<tr><td>There is no chat, no way to book a call and no confirmation page after the form.</td><td>People who reach out in the evening or on a weekend wait for an answer, and many call another firm.</td></tr>' +
+        '<tr><td>The "Client Login" link goes nowhere.</td><td>The site promises clients an online account they cannot open.</td></tr>' +
+        '<tr><td>The blog was last updated in April 2025.</td><td>People who search for help with a lawsuit from a specific creditor find other firms\' articles.</td></tr>' +
+        '<tr><td>Excel Law runs no Google or Facebook ads.</td><td>The parent firm already advertises on Google, with a separate phone number for each state so it can see which ads bring calls. Excel Law does not.</td></tr>' +
+        '<tr><td>Pages about text messages were added to the site on December 14.</td><td>Texting clients looks planned. It needs a record of each person\'s permission to be texted, and a system to send the texts from.</td></tr>' +
         '</tbody></table>' +
-        '<div class="xl-prose"><p>None of this is unusual. It is what a firm looks like when the legal work has grown faster than the systems around it.</p></div>',
+        '<div class="xl-prose"><p>None of this is unusual. It is what a firm looks like when the legal work has grown faster than the tools around it.</p></div>',
       next: [['/why-hubspot', 'Why HubSpot']]
     },
 
@@ -87,7 +87,6 @@
         '</div><div class="xl-prose"><h2>Why "turnkey"</h2><p>Everything in the showcase is standard HubSpot, configured, not custom software. Your team learns one tool, HubSpot keeps it current, and the setup can grow with the firm (a Spanish site, more states, more practice areas) without a rebuild.</p>' +
         '<h2>What to know before deciding</h2><ul>' +
         '<li>The full build uses HubSpot Enterprise (custom objects, the client portal, lead scoring, custom code). A Professional setup is possible with fewer features; we mark Enterprise-only items in the scope.</li>' +
-        '<li>Tracked numbers per ad group need a call-tracking integration alongside HubSpot.</li>' +
         '<li>HubSpot lists debt collection and forgiveness among restricted uses for its own SMS. We would confirm your eligibility with HubSpot before relying on it, or connect a texting tool.</li>' +
         '<li>Your attorney-advertising and state disclosures stay as your team sets them; we build them into every template.</li></ul></div>',
       next: [['/scope', 'What we would build']]
@@ -145,16 +144,7 @@
       eyebrow: 'North Star Communications',
       title: 'Miloš Milosavljević',
       lede: 'Owner of North Star Communications, and the person who built the showcase account. Product and marketing operations background, with a focus on systems that shorten the distance between a business and the people it serves.',
-      body: '<table class="xl-table"><thead><tr><th>Role</th><th>Where</th><th>When</th></tr></thead><tbody>' +
-        '<tr><td>Owner</td><td>North Star Communications</td><td>2019 to now</td></tr>' +
-        '<tr><td>Chief Information Officer</td><td>The Glinda Group</td><td>2025 to 2026</td></tr>' +
-        '<tr><td>Chief Product Officer</td><td>Thrivea</td><td>2023 to 2025</td></tr>' +
-        '<tr><td>Product Development Lead</td><td></td><td>2021 to 2023</td></tr>' +
-        '<tr><td>Senior Account and Marketing Operations Manager</td><td></td><td>2021</td></tr>' +
-        '<tr><td>Product Owner</td><td></td><td>2020 to 2021</td></tr>' +
-        '<tr><td>Chief Marketing Officer</td><td></td><td>2019 to 2020</td></tr>' +
-        '</tbody></table>' +
-        '<div class="xl-prose"><h2>HubSpot certifications</h2></div>' +
+      body: '<div class="xl-prose"><h2>HubSpot certifications</h2></div>' +
         '<table class="xl-table"><thead><tr><th>Certification</th><th>Issued by</th></tr></thead><tbody>' +
         '<tr><td>HubSpot Sales Software</td><td>HubSpot Academy</td></tr>' +
         '<tr><td>Inbound</td><td>HubSpot Academy</td></tr>' +
@@ -162,13 +152,7 @@
         '<tr><td>Inbound Sales</td><td>HubSpot Academy</td></tr>' +
         '<tr><td>Content Marketing</td><td>HubSpot Academy</td></tr>' +
         '</tbody></table>' +
-        '<div class="xl-prose"><p>HubSpot Solutions Partner Program: application in progress, December 2026.</p><h2>Other certifications</h2></div>' +
-        '<table class="xl-table"><thead><tr><th>Certification</th><th>Issued by</th><th>Year</th></tr></thead><tbody>' +
-        '<tr><td>AI Coder: Vibe Coder to Agentic Engineer</td><td>Udemy</td><td>2026</td></tr>' +
-        '<tr><td>Neo4j Fundamentals</td><td>Neo4j</td><td>2025</td></tr>' +
-        '<tr><td>Introduction to Generative AI, Large Language Models, Responsible AI, Image Generation; Encoder-Decoder Architecture; Attention Mechanism</td><td>Google</td><td>2023</td></tr>' +
-        '<tr><td>The Complete UML Course</td><td>Udemy</td><td>2023</td></tr>' +
-        '</tbody></table>',
+        '<div class="xl-prose"><p>HubSpot Solutions Partner Program: application in progress, December 2026.</p></div>',
       next: [['/track-record', 'Debt-defense track record']]
     },
 
