@@ -19,6 +19,7 @@
     ] },
     { id: 'showcase', sec: 'Showcase', items: [
       { label: 'Introduction', route: '/showcase' },
+      { label: 'Every status, in order', route: '/statuses' },
       { label: 'Client: sued over a card', route: '/journey/sued' },
       { label: 'Client: collectors calling', route: '/journey/collectors' },
       { label: 'Client: inside the portal', route: '/journey/portal' },
@@ -27,6 +28,7 @@
       { label: 'Attorney', route: '/journey/attorney' },
       { label: 'Negotiator', route: '/journey/negotiator' },
       { label: 'Client service', route: '/journey/service' },
+      { label: 'How the money moves', route: '/journey/money' },
       { label: 'Managing partner and marketing', route: '/journey/management' }
     ] }
   ];
@@ -243,8 +245,47 @@
         '<a class="xl-card" href="#/journey/attorney"><span class="xl-tag">Team</span><h3>Attorney</h3><p>Lawsuits, answer deadlines and escalations.</p></a>' +
         '<a class="xl-card" href="#/journey/negotiator"><span class="xl-tag">Team</span><h3>Negotiator</h3><p>Debts, offers, client approvals and payment plans.</p></a>' +
         '<a class="xl-card" href="#/journey/service"><span class="xl-tag">Team</span><h3>Client service</h3><p>Questions, tickets and the client portal.</p></a>' +
-        '<a class="xl-card" href="#/journey/management"><span class="xl-tag">Team</span><h3>Managing partner and marketing</h3><p>Dashboards, automation, pages, chat and content.</p></a></div>',
+        '<a class="xl-card" href="#/journey/management"><span class="xl-tag">Team</span><h3>Managing partner and marketing</h3><p>Dashboards, automation, pages, chat and content.</p></a></div>' +
+        '<div class="xl-prose"><h2>End to end</h2></div><div class="xl-grid">' +
+        '<a class="xl-card" href="#/statuses"><span class="xl-tag">Overview</span><h3>Every status, in order</h3><p>All 17 stages a person passes through, from a new lead to a resolved request, on one bar you can click through.</p></a>' +
+        '<a class="xl-card" href="#/journey/money"><span class="xl-tag">Overview</span><h3>How the money moves</h3><p>The quote, monthly deposits, settlement payments and the fee invoice, followed through one client\'s program.</p></a></div>',
       next: [['/journey/sued', 'Start with the first journey']]
+    }
+  };
+
+  /* end-to-end status tour: every stage of the firm's three pipelines, counts as of 17 Dec 2026 */
+  D.tours = {
+    '/statuses': {
+      eyebrow: 'Showcase · End to end',
+      title: 'Every status, <em>in order</em>',
+      labels: { stage: 'stage', means: 'What it means', enters: 'How a record gets here', next: 'What happens next', client: 'What the client sees', owner: 'Who owns it', count: 'In the demo today', example: 'Example:', prev: '← Previous', nextStage: 'Next stage →', bar: 'Every stage, in order', key: 'Dashed circles are closing stages: a record that reaches one leaves that pipeline. The number under each name is how many records sit there in the demo today.' },
+      lede: 'A person who reaches out passes through three pipelines: as a lead with intake, as an enrollment once the firm sends an agreement, and as a client with questions for client service. Click any stage to see what it means, what moves a record there, what happens next, and an example from the demo.',
+      bands: [
+        { label: 'Lead', object: 'Leads · Excel.Law intake', unit: 'lead', units: 'leads', note: 'Leads are worked in HubSpot\'s Sales workspace, which needs a sales seat for each intake specialist. The demo login has no sales seat, so these stages have no screenshot; the stages, the counts and the automation are live in the demo account.', stages: [
+          { name: 'New', count: 6, means: 'Someone has asked for help, by form, chat or phone, and no one at the firm has spoken to them yet.', enters: 'Created when the form is submitted, a chat is handed to intake or a call is logged. The lead score and the qualification workflow run at once and read the debt total and situation from the form.', next: 'The lead goes to an intake specialist with a task to call within five minutes. If no one answers, the follow-up runs: a second call on day 1, an email on day 3 and a last call on day 5. (Built; turned on at launch.)', owner: 'Intake team' },
+          { name: 'Contacted', count: 6, means: 'Intake has spoken with the person or had a reply, and is learning about their debts.', enters: 'Intake moves it after a connected call, a chat or an email reply. Calls, chats and emails all log on the record.', next: 'Intake confirms the debt total, the type of debt and whether anyone has been sued, then moves it on or closes it.', owner: 'Intake specialist' },
+          { name: 'Qualified', count: 4, means: 'The person fits the program: at least $7,500 of unsecured debt and a situation the firm can help with.', enters: 'The qualification workflow marks the contact qualified from the debt total; intake confirms it on the call. (On in the demo.)', next: 'Intake offers a consultation and books it from the shared intake calendar.', owner: 'Intake specialist' },
+          { name: 'Consult booked', count: 4, means: 'A consultation is on the calendar.', enters: 'Intake books the meeting; it is logged on the contact with its time and owner.', next: 'At the consultation the firm explains the program and, if the person wants to go ahead, prepares the estimate.', owner: 'Intake specialist' },
+          { name: 'Proposal sent', count: 3, means: 'The person has the program estimate and the agreement to review.', enters: 'Intake creates the enrollment, sends the estimate as a quote, and sends the program agreement for signature. The enrollment starts at "Program agreement sent".', next: 'Intake follows up until the agreement is signed or the person decides not to go ahead.', owner: 'Intake specialist' },
+          { name: 'Enrolled', count: 12, end: true, means: 'The person signed and is now a client. The lead is closed as won.', enters: 'Intake closes the lead when the enrollment reaches Signed.', next: 'The work carries on in the enrollment pipeline below.', owner: 'Intake, handing over to the negotiation team' },
+          { name: 'Not qualified', count: 3, end: true, means: 'The program is not the right fit, usually because the debt is under $7,500 or is secured.', enters: 'The qualification workflow sets the contact as below the minimum and sends a referral email with other options. (On in the demo.) Intake can also close a lead here after a call.', next: 'Nothing further from intake. The contact stays on file, so a later inquiry starts with the full history.', owner: 'Intake team' },
+          { name: 'Lost', count: 2, end: true, means: 'The person stopped responding or chose another route.', enters: 'Intake closes the lead after the follow-up runs out, with the reason recorded.', next: 'Reported each month by source, so marketing can see which channels bring people who go quiet.', owner: 'Intake team' }
+        ] },
+        { label: 'Enrollment', object: 'Deals · Program enrollment', unit: 'enrollment', units: 'enrollments', stages: [
+          { name: 'Program agreement sent', count: 7, means: 'The agreement and the estimate are with the person, waiting for a signature.', enters: 'Created by intake from the lead at "Proposal sent", with the enrolled debt as the amount.', next: 'Signature moves it to Signed. The forecast counts it at 40%.', owner: 'Intake specialist', shot: 'st09_deal_sent', where: 'HubSpot › Deals › an enrollment waiting for signature' },
+          { name: 'Signed', count: 5, means: 'The client has signed the program agreement.', enters: 'Moved when the signed agreement comes back.', next: 'The enrollment workflow sets up the case: a task to send each creditor a letter of representation within two business days, one record per enrolled debt, the contact marked as a client and given portal access. (Built; turned on at launch.)', client: 'A welcome and a sign-in to the client portal.', owner: 'Negotiation team', shot: 'st10_deal_signed', where: 'HubSpot › Deals › a signed enrollment' },
+          { name: 'First deposit', count: 4, means: 'The first monthly deposit has cleared into the client\'s dedicated account.', enters: 'Moved when the first deposit is recorded as cleared.', next: 'Negotiators start work on the accounts once enough has been saved for a first offer.', client: 'The deposit appears in the portal under Payments.', owner: 'Negotiation team', shot: 'st11_deal_deposit', where: 'HubSpot › Deals › an enrollment with its first deposit in' },
+          { name: 'Active', count: 27, end: true, means: 'The program is running: deposits each month, accounts in negotiation, settlements being paid.', enters: 'Moved once deposits are regular. The enrollment counts as won.', next: 'Each debt moves through negotiation and settlement on its own record. A fee invoice is raised for each settlement once its first payment is made.', client: 'The whole program in the portal: cards, settlements, deposits, documents and requests.', owner: 'Negotiation team and client service', shot: 'st12_deal_active', where: 'HubSpot › Deals › an active enrollment' },
+          { name: 'Did not enroll', count: 4, end: true, means: 'The person did not sign, or cancelled before the first deposit.', enters: 'Intake closes it and picks a closed-lost reason, so the dashboard can show why people did not go ahead.', next: 'Counted in the intake dashboard as a lost enrollment, by source and reason.', owner: 'Intake specialist', shot: 'st13_deal_lost', where: 'HubSpot › Deals › an enrollment that did not go ahead' }
+        ] },
+        { label: 'Client service', object: 'Tickets · Client service', unit: 'request', units: 'requests', stages: [
+          { name: 'New', count: 8, means: 'A client has asked something and no one has picked it up yet.', enters: 'Created from a portal request (automatic, on in the demo), or from an email, chat or call that client service turns into a ticket. The client\'s records come attached.', next: 'Client service picks it up, answers or works on it, and writes a short update for the client.', client: 'The request appears as "New".', owner: 'Client service', shot: 'st14_ticket_new', where: 'HubSpot › Help desk › a new request' },
+          { name: 'Waiting on client', count: 3, means: 'The firm needs something from the client: a document, a date, an answer.', enters: 'Client service moves it after asking.', next: 'When the client replies, the ticket moves back into work.', client: 'The request shows "Waiting for you", with what is needed.', owner: 'Client service', shot: 'st15_ticket_client', where: 'HubSpot › Help desk › a request waiting on the client' },
+          { name: 'Waiting on creditor', count: 6, means: 'The firm has written to a creditor, collector or court and is waiting to hear back.', enters: 'Client service or a negotiator moves it after contacting the other side.', next: 'When the reply comes in, the ticket is updated and resolved or moved back to the client.', client: 'The request shows "We are on it".', owner: 'Client service with the negotiation team', shot: 'st16_ticket_creditor', where: 'HubSpot › Help desk › a request waiting on a creditor' },
+          { name: 'Resolved', count: 9, end: true, means: 'The question is answered or the problem is dealt with.', enters: 'Client service resolves it with a closing update for the client.', next: 'Time to resolve and request types feed the client service dashboard.', client: 'The request shows "Resolved" with the final update.', owner: 'Client service', shot: 'st17_ticket_resolved', where: 'HubSpot › Help desk › a resolved request' }
+        ] }
+      ],
+      next: [['/journey/sued', 'Follow one client through it'], ['/journey/money', 'See how the money moves']]
     }
   };
 
@@ -353,6 +394,25 @@
         { title: 'The program dashboard', text: 'Debt balance by status, debts by creditor, settlements by status and the average settlement as a share of balance.', where: 'Dashboard "Program"', shot: 'n04_dash' }
       ],
       next: [['/journey/service', 'Next: client service']]
+    },
+
+    '/journey/money': {
+      eyebrow: 'Showcase · End to end',
+      title: 'How the money moves',
+      lede: 'One client\'s program followed from the estimate to the firm\'s fee. HubSpot holds the quote, the record of every deposit and creditor payment, and the fee invoices. The money itself moves through an account in the client\'s name, never through HubSpot.',
+      persona: { initials: 'RC', name: 'Renata Cho, Georgia (invented)', about: 'Five credit cards, $31,400 enrolled. Deposits $468 a month, month 7 of an estimated 36.', goal: 'Knows what she pays each month, what each settlement costs, and what the firm charges, before anything is charged.' },
+      steps: [
+        { title: 'The estimate, as a quote', text: 'Before she enrolls, intake sends a quote from her enrollment. It lists each enrolled card and the firm\'s fee on it: 20% of the enrolled balance, charged only after she approves a settlement on that card and its first payment is made. The terms set out the monthly deposit and the estimated length of the program.', where: 'HubSpot › Deals › Cho · Debt program › Quotes', shot: 'i07_quote' },
+        { title: 'Quote, deal and invoices on one record', text: 'Once she signs, the enrollment moves to Active. The deal record keeps the quote, the fee payments and the fee invoices raised so far together, so anyone at the firm can answer a question about money from one screen. Her first fee, $970 on the Capital One settlement, shows as paid.', where: 'HubSpot › Deals › Cho · Debt program', shot: 'mo01_deal' },
+        { title: 'Monthly deposits go into an account in her name', text: 'Each month $468 moves from her bank to a dedicated account that she owns, held by a payment provider. HubSpot does not take these deposits. It keeps a record of each one, with the date it cleared, and shows it to her in the portal. The August deposit that bounced and cleared on retry is there too.', where: 'Client portal › Payments', shot: 'p03_payments' },
+        { title: 'The firm sees the same ledger', text: 'Every monthly deposit and every payment to a creditor is a program payment record linked to her: type, amount, status, who it was paid to, the scheduled date and the date it cleared. The returned August deposit and its retry are both there. Client service answers "did my payment go through" from this list.', where: 'HubSpot › Program payments', shot: 'mo02_ledger' },
+        { title: 'A settlement sets the creditor payments', text: 'When a negotiator reaches an offer, the settlement record holds the amount, the percentage of the balance and the payment plan. Nothing is paid until she approves it. Payments to the creditor then come out of her dedicated account on the agreed dates.', where: 'Settlement record', shot: 'a11_settlement' },
+        { title: 'A fee invoice once a settlement is paying', text: 'After the first payment reaches the creditor, the firm\'s fee on that card is invoiced, linked to her contact and her enrollment. Cards that are not settled are never invoiced. Six invoices exist in the demo, one per settlement that has started paying.', where: 'HubSpot › Invoices', shot: 'n05_invoices' },
+        { title: 'What the invoice says', text: 'One line for the settled card: the enrolled balance, the settlement and the date of the first payment. It carries no payment link, because the fee is drawn from her dedicated account rather than paid by card.', where: 'Invoice preview', shot: 'n06_invoice' },
+        { title: 'Marked paid when the fee is drawn', text: 'When the provider releases a fee to the firm, a payment is recorded against its invoice with the date and a note, and no receipt email goes out. The six fees in the demo all show as succeeded, so the firm\'s fee income can be reported from HubSpot alongside the enrollments it came from.', where: 'HubSpot › Payments', shot: 'mo03_paid' },
+        { title: 'What a live setup would add', text: 'In the demo these records were entered by hand. In a live setup, deposits, creditor payments and fee releases would come in from the dedicated account provider each day, so the ledger, the portal and the invoices stay current without anyone typing them. HubSpot payments, subscriptions and card checkout are not used, as the program charges nothing up front.', where: 'Scope note' }
+      ],
+      next: [['/statuses', 'See every status, in order'], ['/journey/management', 'Next: managing partner and marketing']]
     },
 
     '/journey/service': {
